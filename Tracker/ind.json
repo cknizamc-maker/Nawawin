@@ -1,0 +1,21 @@
+{
+  "name": "dynamic-tracker-dashboard",
+  "version": "1.0.0",
+  "description": "A dynamic task tracking dashboard with interactive filtering and chart visualizations.",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "dashboard",
+    "tracker",
+    "tailwind",
+    "chartjs"
+  ],
+  "author": "Nizamudheen CK",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
